@@ -57,8 +57,6 @@ In this step, the final output is being displayed. Here is how, we can add the t
 
 ![](https://github.com/RithinPaul-Stack/ICP_5_WebProgramming/blob/main/Documentation/Screenshot%20(313).png)
 
-![](https://github.com/RithinPaul-Stack/ICP_5_WebProgramming/blob/main/Documentation/Screenshot%20(314).png)
-
 ![](https://github.com/RithinPaul-Stack/ICP_5_WebProgramming/blob/main/Documentation/Screenshot%20(315).png)
 
 In this step, the tasks are deleted by user.
