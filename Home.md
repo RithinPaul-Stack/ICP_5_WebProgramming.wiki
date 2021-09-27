@@ -2,6 +2,10 @@ Welcome to the ICP_5_WebProgramming wiki!
 
 In this ICP, a todo list and a timer module using Angular are demonstrated.
 
+Source code: https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RithinPaul-Stack
+
+Video Explanation: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a107365e-5220-4b56-8dae-adaf0151a7dc
+
 Initially, we start with the index.html file is the todo app folder.
 
 ![](https://github.com/RithinPaul-Stack/ICP_5_WebProgramming/blob/main/Documentation/Screenshot%20(297).png)
